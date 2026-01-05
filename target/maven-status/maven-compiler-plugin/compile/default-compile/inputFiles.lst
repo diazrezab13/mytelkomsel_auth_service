@@ -1,0 +1,10 @@
+/Users/pesonnaoptimajasa/Documents/Belajar/mytelkomselapp/mytelkomsel_auth_service/src/main/java/com/mytelkomsel/auth_service/AuthServiceApplication.java
+/Users/pesonnaoptimajasa/Documents/Belajar/mytelkomselapp/mytelkomsel_auth_service/src/main/java/com/mytelkomsel/auth_service/config/DataStore.java
+/Users/pesonnaoptimajasa/Documents/Belajar/mytelkomselapp/mytelkomsel_auth_service/src/main/java/com/mytelkomsel/auth_service/config/LogFilter.java
+/Users/pesonnaoptimajasa/Documents/Belajar/mytelkomselapp/mytelkomsel_auth_service/src/main/java/com/mytelkomsel/auth_service/controller/AuthController.java
+/Users/pesonnaoptimajasa/Documents/Belajar/mytelkomselapp/mytelkomsel_auth_service/src/main/java/com/mytelkomsel/auth_service/dto/AuthData.java
+/Users/pesonnaoptimajasa/Documents/Belajar/mytelkomselapp/mytelkomsel_auth_service/src/main/java/com/mytelkomsel/auth_service/dto/AuthResponse.java
+/Users/pesonnaoptimajasa/Documents/Belajar/mytelkomselapp/mytelkomsel_auth_service/src/main/java/com/mytelkomsel/auth_service/dto/LoginRequest.java
+/Users/pesonnaoptimajasa/Documents/Belajar/mytelkomselapp/mytelkomsel_auth_service/src/main/java/com/mytelkomsel/auth_service/dto/OtpRequest.java
+/Users/pesonnaoptimajasa/Documents/Belajar/mytelkomselapp/mytelkomsel_auth_service/src/main/java/com/mytelkomsel/auth_service/dto/WebResponse.java
+/Users/pesonnaoptimajasa/Documents/Belajar/mytelkomselapp/mytelkomsel_auth_service/src/main/java/com/mytelkomsel/auth_service/service/AuthService.java
